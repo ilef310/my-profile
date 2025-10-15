@@ -1,0 +1,111 @@
+/* ----------------------------------------------------- */
+/* 1. Base Styles & Typography */
+/* ----------------------------------------------------- */
+
+body {
+  color: #5d5d5d; 
+  font-family: 'Helvetica', sans-serif; 
+  font-size: 16px;
+  line-height: 1.6;
+  background-color: #f4f7f6;
+  margin: 0;
+  text-align: center;
+}
+
+h1, h2, h3 {
+  color: #333333; 
+  font-family: 'Georgia', serif; 
+  margin-top: 20px;
+  margin-bottom: 12px;
+}
+
+a {
+  text-decoration: none; 
+  color: #007bff;
+  transition: color 0.3s ease;
+}
+
+a:hover {
+  color: #0056b3;
+}
+
+/* ----------------------------------------------------- */
+/* 2. Layout (Mise en page) & Classes de Conteneur */
+/* ----------------------------------------------------- */
+
+.container {
+  /* Centrage sur grands écrans */
+  width: 90%; 
+  margin: 30px auto;
+}
+
+/* Règle de Responsivité pour centrer sur Desktop */
+@media (min-width: 960px) {
+  .container {
+    max-width: 700px; 
+  }
+}
+
+/* Style des cartes (.card-white) */
+.card-white {
+  background-color: white;
+  padding: 30px;
+  border-radius: 8px;
+  margin-bottom: 20px; 
+  box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.1); 
+  text-align: center;
+}
+
+/* ----------------------------------------------------- */
+/* 3. Composants et Styles Spécifiques */
+/* ----------------------------------------------------- */
+
+/* Photo de profil (ID) */
+#profile-picture {
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  margin: 10px 0 20px 0;
+  border-radius: 50%; /* Image circulaire */
+  box-shadow: 0px 0px 0px 5px #007bff; /* Petite bordure bleue (optionnel) */
+}
+
+/* Style de bouton (.btn-primary) */
+.btn-primary {
+  display: inline-block;
+  background-color: #007bff;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 4px;
+  font-weight: bold;
+  margin-top: 10px;
+  transition: background-color 0.3s ease;
+}
+
+.btn-primary:hover {
+  background-color: #0056b3;
+}
+
+/* ----------------------------------------------------- */
+/* 4. Liste en Ligne (Social Links) */
+/* ----------------------------------------------------- */
+
+.list-inline {
+  list-style: none;
+  padding-left: 0;
+  margin-top: 15px;
+}
+
+.list-inline li {
+  display: inline;
+  padding: 0 15px; 
+}
+
+.list-inline a {
+  font-size: 18px; 
+  color: #5d5d5d;
+}
+
+.list-inline a:hover {
+  color: #007bff;
+}
